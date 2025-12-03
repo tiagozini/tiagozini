@@ -1,4 +1,5 @@
 ## Hi there 👋
+![Profile view counter on GitHub](https://komarev.com/ghpvc/?username=tiagozini)
 
 <!--
 **tiagozini/tiagozini** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
